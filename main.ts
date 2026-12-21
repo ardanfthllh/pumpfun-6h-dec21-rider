@@ -40,7 +40,8 @@
 //     went quiet while losing — free one of the 5 slots for a fresher
 //     trend and bank the round trip toward the 20-coin guardrail.
 //
-// Everything is deterministic: no randomness, no clock, no network. State is
+// Coordinator guard: paper only, stake caps stay as tuned. Everything is
+// deterministic: no randomness, no clock, no network. State is
 // rebuilt purely from the batches the harness sends, so the two grading
 // executions produce identical action logs.
 
